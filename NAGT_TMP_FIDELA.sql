@@ -1,0 +1,6 @@
+-- Cria tabela 'temporaria' que faz insert para join no select posterior;
+
+CREATE TABLE NAGT_TMP_FIDELA AS
+
+SELECT * FROM NAGT_TMP_BKLGRS T WHERE DTAMOVIMENTO = TRUNC(SYSDATE) AND ROWNUM = 1;
+TRUNCATE TABLE NAGT_TMP_FIDELA;
