@@ -31,7 +31,7 @@ BEGIN
     
     SELECT COUNT(1) 
       INTO v_qtd
-      FROM NAGV_BKLGRS_FILIAL T
+      FROM NAGV_FIDELA_FILIAL T
      WHERE T.DATA_CAD = TRUNC(SYSDATE) -1;
      
     IF psTipoAgrup = 'F' OR psTipoAgrup != 'F' AND v_qtd > 0 THEN
