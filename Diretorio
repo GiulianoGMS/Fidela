@@ -1,0 +1,4 @@
+-- Cria o diretorio para utilizacao na proc
+-- Criar pasta no servidor com mesmo nome
+
+CREATE DIRECTORY FIDELA AS '/u02/arquivos/fidela';
